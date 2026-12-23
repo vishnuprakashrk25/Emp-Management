@@ -27,8 +27,8 @@ A simple, MVC-structured Employee Management System built with Laravel 12 and Bo
    ```
 
 2. **Database configuration**:
-   - **SQLite (default)**: `DB_CONNECTION=sqlite` is pre-configured with `database/database.sqlite`.
-   - **MySQL (XAMPP)**: Update `.env` with `DB_CONNECTION=mysql`, `DB_DATABASE=emp_management`, `DB_USERNAME=root`, `DB_PASSWORD=`.
+   - **MySQL (default)**: Create a database named `emp_management` (or let Laravel create/use it) and ensure `.env` has:
+     `DB_CONNECTION=mysql`, `DB_HOST=127.0.0.1`, `DB_PORT=3306`, `DB_DATABASE=emp_management`, `DB_USERNAME=root`, `DB_PASSWORD=`.
 
 3. **Run migrations, seeders, and storage link**:
    ```bash
