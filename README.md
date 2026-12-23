@@ -14,7 +14,7 @@ A simple, MVC-structured Employee Management System built with Laravel 12 and Bo
 
 ## Default Admin Credentials
 
-- **Email**: `admin@alisonsgroup.com`
+- **Email**: `admin@admin.com`
 - **Password**: `password`
 
 ## Setup Instructions

@@ -24,12 +24,12 @@ class EmployeeManagementTest extends TestCase
     public function test_admin_can_login_and_logout(): void
     {
         $admin = User::factory()->create([
-            'email' => 'admin@alisonsgroup.com',
+            'email' => 'admin@admin.com',
             'password' => bcrypt('password'),
         ]);
 
         $this->post(route('login.attempt'), [
-            'email' => 'admin@alisonsgroup.com',
+            'email' => 'admin@admin.com',
             'password' => 'password',
         ])->assertRedirect(route('employees.index'));
 

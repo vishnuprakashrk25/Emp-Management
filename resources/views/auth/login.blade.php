@@ -52,7 +52,7 @@
                 </form>
 
                 <div class="mt-4 pt-3 border-top text-center small text-muted">
-                    Default Admin: <code>admin@alisonsgroup.com</code> / <code>password</code>
+                    Default Admin: <code>admin@admin.com</code> / <code>password</code>
                 </div>
             </div>
         </div>
